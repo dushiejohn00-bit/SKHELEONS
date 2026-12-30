@@ -83,7 +83,7 @@ app.post('/api/connect',async(req,res)=>{
  }catch(e){console.log('CONNECT ERROR:',e.message);res.json({ok:false,error:e.message});}
 });
 app.get('/overlay',(req,res)=>res.send(`<!doctype html><head><style>
-body{margin:0;font-family:Arial Black,Arial;background:transparent;overflow:hidden}
+body{zoom:1.7;font-family:Arial Black,Arial;background:transparent;overflow:hidden}
 #idle{margin:60px auto;width:560px;text-align:center;color:white;background:linear-gradient(135deg,#12002e,#001a1a);border:3px solid #00ffcc;border-radius:24px;padding:28px;box-shadow:0 0 35px #00ffcc;animation:float 2s ease-in-out infinite}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
 .glow{color:#00ffcc;text-shadow:0 0 18px #00ffcc;font-size:34px}
